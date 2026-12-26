@@ -23,7 +23,7 @@
     "node": ">=12.20"
   },
   "scripts": {
-    "test": "jest",
+    "test": "vitest run",
     "prepare": "is-ci || husky",
     "lint": "oxlint ."
   },
@@ -36,13 +36,13 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@jest/globals": "^30.5.2",
+    "@vitest/coverage-v8": "^5.1.2",
     "husky": "^9.1.7",
     "is-ci": "^4.1.0",
-    "jest": "^30.5.2",
     "lint-staged": "^17.7.1",
     "oxlint": "^1.99.0",
     "publint": "^0.3.25",
+    "vitest": "^5.1.2",
     "webpack": "^5.114.4"
   }
 }

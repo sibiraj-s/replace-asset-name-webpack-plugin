@@ -1,11 +1,11 @@
-const fs = require('node:fs');
-const path = require('node:path');
-const { it, expect } = require('@jest/globals');
+import fs from 'node:fs';
+import path from 'node:path';
+import { it, expect } from 'vitest';
 
-const getCompiler = require('./helpers/getCompiler');
-const compile = require('./helpers/compile');
+import getCompiler from './helpers/getCompiler.js';
+import compile from './helpers/compile.js';
 
-const ReplaceAssetNamePlugin = require('../src/index.js');
+import ReplaceAssetNamePlugin from '../src/index.js';
 
 const getAssetNames = (stats) => {
   const { assets } = stats.compilation;

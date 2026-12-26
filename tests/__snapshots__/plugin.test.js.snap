@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`should do nothing when target asset is not found: assets 1`] = `
+exports[`should do nothing when target asset is not found > assets 1`] = `
 [
   "js/main-8aba86cedce85475afac.js",
   "js/secondary-8958e506bee0b1ef37d7.js",
@@ -9,7 +9,7 @@ exports[`should do nothing when target asset is not found: assets 1`] = `
 ]
 `;
 
-exports[`should replace the asset name correctly in dev mode: assets 1`] = `
+exports[`should replace the asset name correctly in dev mode > assets 1`] = `
 [
   "js/main.js",
   "js/secondary.js",
@@ -18,7 +18,7 @@ exports[`should replace the asset name correctly in dev mode: assets 1`] = `
 ]
 `;
 
-exports[`should replace the asset name correctly in prod mode: assets 1`] = `
+exports[`should replace the asset name correctly in prod mode > assets 1`] = `
 [
   "js/main-0ba94ddb0834098c5599.js",
   "js/secondary-8958e506bee0b1ef37d7.js",
@@ -27,7 +27,7 @@ exports[`should replace the asset name correctly in prod mode: assets 1`] = `
 ]
 `;
 
-exports[`should replace the asset name correctly when replace is a string: assets 1`] = `
+exports[`should replace the asset name correctly when replace is a string > assets 1`] = `
 [
   "js/main.js",
   "js/secondary.js",
@@ -36,7 +36,7 @@ exports[`should replace the asset name correctly when replace is a string: asset
 ]
 `;
 
-exports[`should replace the asset name correctly when search is a regex: assets 1`] = `
+exports[`should replace the asset name correctly when search is a regex > assets 1`] = `
 [
   "js/main-0ba94ddb0834098c5599.js",
   "js/secondary-8958e506bee0b1ef37d7.js",
@@ -45,7 +45,7 @@ exports[`should replace the asset name correctly when search is a regex: assets 
 ]
 `;
 
-exports[`should transform the asset: assets 1`] = `
+exports[`should transform the asset > assets 1`] = `
 [
   "js/main-bc72e4da2fcd793b3a35.js",
   "js/secondary-8958e506bee0b1ef37d7.js",
@@ -54,7 +54,7 @@ exports[`should transform the asset: assets 1`] = `
 ]
 `;
 
-exports[`should transform the asset: mainJS 1`] = `
+exports[`should transform the asset > mainJS 1`] = `
 "console.log(\`secondary-8958e506bee0b1ef37d7.js\`);
 //# sourceMappingURL=main-bc72e4da2fcd793b3a35.js.map"
 `;

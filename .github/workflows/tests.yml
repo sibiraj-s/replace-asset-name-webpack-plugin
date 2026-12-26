@@ -7,11 +7,11 @@ on:
     branches: master
 
 env:
-  NODE_VERSION: 18
+  NODE_VERSION: 24
 
 jobs:
   test:
-    name: Jest
+    name: Vitest
     runs-on: ubuntu-latest
 
     steps:
